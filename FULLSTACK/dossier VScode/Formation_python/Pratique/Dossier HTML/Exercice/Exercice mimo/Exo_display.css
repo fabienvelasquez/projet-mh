@@ -19,10 +19,12 @@ body {
 
     display: flex;
     gap: 10px; /*écarte les box*/
-    align-items: center; /*Contrôle l'alignement des enfants dans la mise en page */
+    align-items: flex-start; /*Contrôle l'alignement des enfants dans la mise en page */
+    align-content:center
     justify-content: center; /* déplace les éléments
     ex : center, flex-end, space-around, space-between */
-    /*justify-content: center;*/
+    flex-wrap: wrap; /*Recadre les box pour qu'elles ne sortent pas du parent */
+    flex-direction: column; /* Change l'axe des box, en Column ou en Row*/
 
     /* main axes : l'axe X (de gauche à droite) géré par "justify-content"
     cross axes : l'axe Y (de haut en bas) géré par "align-items" */
@@ -35,3 +37,9 @@ body {
     border-radius: 5px;
     color: #f1f1f1;
 }
+
+/*.flex-item:nth-child(3){
+    align-self: flex-end;
+}
+    nth-child choisi un enfant en particulier
+*/
