@@ -19,13 +19,13 @@ body {
 
     display: flex;
     gap: 10px; /*écarte les box*/
-    align-items: flex-start; /*Contrôle l'alignement des enfants dans la mise en page */
-    justify-content: space-between; /* déplace les éléments
+    align-items: center; /*Contrôle l'alignement des enfants dans la mise en page */
+    justify-content: center; /* déplace les éléments
     ex : center, flex-end, space-around, space-between */
     /*justify-content: center;*/
 
-    /* main access : l'axe X (de gauche à droite) géré par "justify-content"
-    cross access : l'axe Y (de haut en bas) géré par "align-items" */
+    /* main axes : l'axe X (de gauche à droite) géré par "justify-content"
+    cross axes : l'axe Y (de haut en bas) géré par "align-items" */
 }
 
 .flex-item{
