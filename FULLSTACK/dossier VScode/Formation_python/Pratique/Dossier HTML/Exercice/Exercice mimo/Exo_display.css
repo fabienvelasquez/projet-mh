@@ -1,0 +1,37 @@
+::before, ::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #111;
+    padding: 125px 14px 0;
+}
+
+.flex-container{
+    max-width: 700px;
+    min-height: 300px;
+    margin: 0 auto;
+    padding: 12px;
+    background: beige;
+
+    display: flex;
+    gap: 10px; /*écarte les box*/
+    align-items: flex-start; /*Contrôle l'alignement des enfants dans la mise en page */
+    justify-content: space-between; /* déplace les éléments
+    ex : center, flex-end, space-around, space-between */
+    /*justify-content: center;*/
+
+    /* main access : l'axe X (de gauche à droite) géré par "justify-content"
+    cross access : l'axe Y (de haut en bas) géré par "align-items" */
+}
+
+.flex-item{
+    background: crimson;
+    border: 2px solid #111;
+    padding: 20px;
+    border-radius: 5px;
+    color: #f1f1f1;
+}
