@@ -28,9 +28,9 @@ body {
     justify-content: space-around; /* déplace les éléments
     ex : center, flex-end, space-around, space-between */
 
-    /*flex-wrap: wrap; /*Recadre les box pour qu'elles ne sortent pas du parent */
+    flex-wrap: wrap; /*Recadre les box pour qu'elles ne sortent pas du parent */
 
-    flex-direction: row; /* Change l'axe des box, en Column ou en Row*/
+    /*flex-direction: row; /* Change l'axe des box, en Column ou en Row*/
 
     /* main axes : l'axe X (de gauche à droite) géré par "justify-content"
     cross axes : l'axe Y (de haut en bas) géré par "align-items" */
@@ -43,11 +43,11 @@ body {
     border-radius: 5px;
     color: #f1f1f1;
 
-    width: 200px;
-    flex-shrink: 0;
+    width: 100px;
+    flex-shrink: 1;
 
-    /* Flex-grow: 1;
-    Fais en sorte que les éléments enfants prennent toutes la taille du conteneur parent */
+    Flex-grow: 1;
+    /* Fais en sorte que les éléments enfants prennent toutes la taille du conteneur parent */
 }
 
 /*.flex-item:nth-child(3){
